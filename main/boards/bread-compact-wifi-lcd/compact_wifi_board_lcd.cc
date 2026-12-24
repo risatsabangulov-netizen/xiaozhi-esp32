@@ -1,3 +1,4 @@
+#define LCD_TYPE_ILI9341_SERIAL
 #include "wifi_board.h"
 #include "codecs/no_audio_codec.h"
 #include "display/lcd_display.h"
